@@ -47,7 +47,7 @@ onMounted(() => {
   // mapa.ajustarVista()
 })
 
-defineExpose(mapa)
+defineExpose({ mapa })
 </script>
 
 <template>
